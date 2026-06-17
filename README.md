@@ -1,2 +1,15 @@
-# ua-graphics-website
-A modern and responsive graphic design website built for UA Graphics using HTML, CSS, and JavaScript. Created as a practice project with AI assistance and manual coding.
+I created this UA Graphics website as a practice project to improve my frontend development skills.
+I designed and developed this website using a mix of AI assistance and my own coding. 
+The main goal was to create a clean, modern, and responsive website for a graphic design brand.
+## Features
+- Responsive design for different screen sizes
+- Modern and attractive UI
+- Hero section
+- Services section
+- Portfolio showcase
+- Contact section
+- Smooth animations
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
